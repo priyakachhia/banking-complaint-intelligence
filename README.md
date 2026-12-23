@@ -1,6 +1,6 @@
 # Banking Complaint Intelligence
 
-[Explore the interactive Tableau dashboard](https://public.tableau.com/app/profile/priya.mihir.kachhia/viz/BankingComplaintIntelligence/BankingComplaintIntelligence) · [Methods and validation](ANALYSIS.md)
+[Explore the interactive Tableau dashboard](https://public.tableau.com/app/profile/priya.mihir.kachhia/viz/BankingComplaintIntelligence/BankingComplaintIntelligence) · [Download Tableau Workbook](https://github.com/priyakachhia/banking-complaint-intelligence/raw/refs/heads/main/Banking_Complaint_Intelligence.twbx) · [Methods and Validation](ANALYSIS.md)
 
 **Why did complaint volume rise when January was down by 10,008 complaints?** From February through September 2026, complaints increased in every month compared with 2025. Those eight increases added 21,247 complaints, bringing the January–September total to 143,202, up **8.52%** from 131,963.
 
